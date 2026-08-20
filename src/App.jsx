@@ -1,13 +1,13 @@
-import { MoveUpRight } from "lucide-react";
+import { MoveUpRight, Plus } from "lucide-react";
 import Navbar from "./components/Navbar";
 
 function App() {
   return (
-    <div className="bg-background px-4">
+    <div className="bg-background px-4 pb-12">
       <Navbar />
       <div className="flex gap-4 mt-4">
         <BannerLeftBox />
-        <BannerLeftBox />
+        <BannerRightBox />
       </div>
     </div>
   );
@@ -41,6 +41,62 @@ const BannerLeftBox = () => {
             growth, expansion.
           </span>
         </div>
+      </div>
+    </div>
+  );
+};
+
+const BannerRightBox = () => {
+  const people = [
+    {
+      name: "John Doe",
+      image:
+        "https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=3387&q=80",
+    },
+    {
+      name: "Robert Johnson",
+      image:
+        "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YXZhdGFyfGVufDB8fDB8fHww&auto=format&fit=crop&w=800&q=60",
+    },
+    {
+      name: "Jane Smith",
+      image:
+        "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YXZhdGFyfGVufDB8fDB8fHww&auto=format&fit=crop&w=800&q=60",
+    },
+  ];
+  return (
+    <div className="w-full relative rounded-3xl overflow-hidden">
+      <div className="absloute right-0 top-0">
+        <img
+          src="https://themejunction.net/html/bexon/demo/assets/images/hero/hero-img.webp"
+          alt="hero-image"
+          className="object-fill w-full h-full"
+        />
+      </div>
+      <div className="px-4 py-6 absolute left-0 bottom-0 z-10 w-fit rounded-xl bg-white items-center">
+        <div className="flex mb-3">
+          {people.map((p, index) => (
+            <div className="relative -mr-4" key={index}>
+              <img
+                height={100}
+                width={100}
+                src={p.image}
+                alt={p.name}
+                className="relative m-0 h-14 w-14 rounded-full border-2 border-white object-cover object-top p-0"
+              />
+            </div>
+          ))}
+          <div className="relative text-center text-4xl text-white bg-primary m-0 h-14 w-14 rounded-full border-2 border-white object-cover object-top p-0">
+            +
+          </div>
+        </div>
+
+        <div className="text-4xl font-bold">30K</div>
+        <p className="mt-3 text-md text-gray-500">
+          Happy customer we have
+          <br />
+          world-wide.
+        </p>
       </div>
     </div>
   );
