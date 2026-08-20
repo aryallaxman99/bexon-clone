@@ -2,7 +2,7 @@ import { ArrowUpRight, ChevronDown, MenuIcon, Search } from "lucide-react";
 
 const Navbar = () => {
   return (
-    <div className="flex items-center justify-between border-0 rounded-b-xl mx-7 bg-white px-7 py-6">
+    <div className="flex items-center justify-between border-0 rounded-b-xl bg-white px-7 py-6">
       <div className="max-w-36 hover:cursor-pointer">
         <img
           src="https://themejunction.net/html/bexon/demo/assets/images/logos/logo.webp"
