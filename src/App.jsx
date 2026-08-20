@@ -1,14 +1,16 @@
-import { MoveUpRight, Plus } from "lucide-react";
+import { MoveUpRight } from "lucide-react";
 import Navbar from "./components/Navbar";
+import Expertise from "./components/Expertise";
 
 function App() {
   return (
     <div className="bg-background px-4 pb-12">
       <Navbar />
-      <div className="flex gap-4 mt-4">
+      <div className="flex gap-4 my-4">
         <BannerLeftBox />
         <BannerRightBox />
       </div>
+      <Expertise />
     </div>
   );
 }
